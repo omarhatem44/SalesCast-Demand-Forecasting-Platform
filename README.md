@@ -466,7 +466,7 @@ engineering → model selection → forecast, hands-free. Multi-domain validatio
 ## 👤 Author
 
 **Omar Hatem** — ML / MLOps Engineer · Cairo, Egypt
-[GitHub](https://github.com/omarhatem44) · [LinkedIn](https://www.linkedin.com/in/omar-hatem-mohamed-355ba4369/)
+[GitHub](https://github.com/omarhatem44) · [LinkedIn](https://www.linkedin.com/in/omar-hatem-mohamed)
 
 ---
 
