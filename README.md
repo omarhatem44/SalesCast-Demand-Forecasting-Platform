@@ -19,9 +19,7 @@ version gated on beating the current champion.
 [![MLflow](https://img.shields.io/badge/MLflow-Tracking%20%26%20Registry-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)](https://mlflow.org)
 [![Docker](https://img.shields.io/badge/Docker-Containerized-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://docker.com)
 [![Kubernetes](https://img.shields.io/badge/Kubernetes-HPA%20Autoscaling-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://kubernetes.io)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Online-3DDC84?style=for-the-badge)](https://salescast.duckdns.org)
 
-**🌐 Live demo: [salescast.duckdns.org](https://salescast.duckdns.org)**
 
 </div>
 
@@ -327,7 +325,7 @@ Claims in a README are cheap, so here is the split.
 | Airflow conditional retraining DAG | runs locally |
 | Kubernetes (Deployment, Service, HPA) | applied to a live cluster; manifests CI-validated |
 | Autoscaling | demonstrated: 2 → 10 replicas under load, back to 2 after the 300s window |
-| AWS | **not deployed** — the live demo runs on a single host |
+| AWS | **not deployed** — the demo ran on a single host |
 | `deploy_model` task in the DAG | **a stub** — it logs intent; the retrained model is not rolled out automatically |
 | Drift input to the DAG | **simulated** for the demo; it resamples the reference rather than reading a live production window |
 | MLflow backend | **single-machine SQLite** — fine for one process, wrong for a cluster |
